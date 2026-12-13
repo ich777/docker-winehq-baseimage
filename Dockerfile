@@ -13,3 +13,5 @@ RUN dpkg --add-architecture i386 && \
 	apt-get -y --purge remove gnupg2 && \
 	apt-get -y autoremove && \
 	rm -rf /var/lib/apt/lists/*
+
+RUN ln -s /opt/wine-stable/bin/wine /usr/bin/wine64
